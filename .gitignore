@@ -1,0 +1,3 @@
+project/.env
+project/.env.*
+!project/.env.example

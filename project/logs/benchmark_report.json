@@ -1,0 +1,502 @@
+[
+  {
+    "question": "List all products",
+    "generated_sql": "SELECT p.*\nFROM products AS p\nORDER BY p.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 705.25,
+    "error": ""
+  },
+  {
+    "question": "Get all customers",
+    "generated_sql": "SELECT c.*\nFROM customers AS c\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 344.26,
+    "error": ""
+  },
+  {
+    "question": "Show all orders",
+    "generated_sql": "SELECT o.*\nFROM orders AS o\nORDER BY o.\"orderNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 366.76,
+    "error": ""
+  },
+  {
+    "question": "List all employees",
+    "generated_sql": "SELECT e.*\nFROM employees AS e\nORDER BY e.\"employeeNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 309.53,
+    "error": ""
+  },
+  {
+    "question": "Get all offices",
+    "generated_sql": "SELECT o.*\nFROM offices AS o\nORDER BY o.\"officeCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 330.08,
+    "error": ""
+  },
+  {
+    "question": "Show all product lines",
+    "generated_sql": "SELECT DISTINCT pl.\"productLine\"\nFROM productlines AS pl\nORDER BY pl.\"productLine\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 328.25,
+    "error": ""
+  },
+  {
+    "question": "List all payments",
+    "generated_sql": "SELECT p.*\nFROM payments AS p\nORDER BY p.\"customerNumber\", p.\"checkNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 320.46,
+    "error": ""
+  },
+  {
+    "question": "Get product names and prices",
+    "generated_sql": "SELECT p.\"productName\", p.\"buyPrice\", p.\"MSRP\"\nFROM products AS p\nORDER BY p.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 332.29,
+    "error": ""
+  },
+  {
+    "question": "Get customer names and cities",
+    "generated_sql": "SELECT c.\"customerName\", c.\"city\"\nFROM customers AS c\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 323.64,
+    "error": ""
+  },
+  {
+    "question": "List employee first and last names",
+    "generated_sql": "SELECT e.\"firstName\", e.\"lastName\"\nFROM employees AS e\nORDER BY e.\"employeeNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 334.3,
+    "error": ""
+  },
+  {
+    "question": "Get all order dates",
+    "generated_sql": "SELECT o.\"orderDate\"\nFROM orders AS o\nORDER BY o.\"orderDate\", o.\"orderNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 380.79,
+    "error": ""
+  },
+  {
+    "question": "Show product vendor list",
+    "generated_sql": "SELECT DISTINCT p.\"productVendor\"\nFROM products AS p\nORDER BY p.\"productVendor\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 348.1,
+    "error": ""
+  },
+  {
+    "question": "Get all product codes",
+    "generated_sql": "SELECT p.\"productCode\"\nFROM products AS p\nORDER BY p.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 326.03,
+    "error": ""
+  },
+  {
+    "question": "List all countries from offices",
+    "generated_sql": "SELECT DISTINCT o.\"country\"\nFROM offices AS o\nORDER BY o.\"country\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 330.37,
+    "error": ""
+  },
+  {
+    "question": "Show all order statuses",
+    "generated_sql": "SELECT DISTINCT o.status\nFROM orders AS o\nORDER BY o.status;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 347.42,
+    "error": ""
+  },
+  {
+    "question": "Get all payment amounts",
+    "generated_sql": "SELECT p.amount\nFROM payments AS p\nORDER BY p.\"customerNumber\", p.\"checkNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 336.09,
+    "error": ""
+  },
+  {
+    "question": "List all job titles",
+    "generated_sql": "SELECT DISTINCT e.\"jobTitle\"\nFROM employees AS e\nORDER BY e.\"jobTitle\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 333.0,
+    "error": ""
+  },
+  {
+    "question": "Get customer phone numbers",
+    "generated_sql": "SELECT c.phone\nFROM customers AS c\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 326.77,
+    "error": ""
+  },
+  {
+    "question": "Show product MSRP values",
+    "generated_sql": "SELECT p.\"MSRP\"\nFROM products AS p\nORDER BY p.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 322.54,
+    "error": ""
+  },
+  {
+    "question": "List order numbers",
+    "generated_sql": "SELECT o.\"orderNumber\"\nFROM orders AS o\nORDER BY o.\"orderNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 324.79,
+    "error": ""
+  },
+  {
+    "question": "Get orders with customer names",
+    "generated_sql": "SELECT o.\"orderNumber\", o.\"orderDate\", c.\"customerName\"\nFROM orders AS o\nJOIN customers AS c\n  ON c.\"customerNumber\" = o.\"customerNumber\"\nORDER BY o.\"orderNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 290.7,
+    "error": ""
+  },
+  {
+    "question": "Get employees with office city",
+    "generated_sql": "SELECT e.\"employeeNumber\", e.\"firstName\", e.\"lastName\", o.city AS \"officeCity\"\nFROM employees AS e\nJOIN offices AS o\n  ON o.\"officeCode\" = e.\"officeCode\"\nORDER BY e.\"employeeNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 318.58,
+    "error": ""
+  },
+  {
+    "question": "Get payments with customer names",
+    "generated_sql": "SELECT p.\"customerNumber\", p.\"checkNumber\", p.\"paymentDate\", p.amount, c.\"customerName\"\nFROM payments AS p\nJOIN customers AS c\n  ON c.\"customerNumber\" = p.\"customerNumber\"\nORDER BY p.\"customerNumber\", p.\"checkNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 337.77,
+    "error": ""
+  },
+  {
+    "question": "Get order details with product names",
+    "generated_sql": "SELECT od.\"orderNumber\", od.\"productCode\", pr.\"productName\", od.\"quantityOrdered\", od.\"priceEach\"\nFROM orderdetails AS od\nJOIN products AS pr\n  ON pr.\"productCode\" = od.\"productCode\"\nORDER BY od.\"orderNumber\", od.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 337.64,
+    "error": ""
+  },
+  {
+    "question": "Get products with product line description",
+    "generated_sql": "SELECT pr.\"productCode\", pr.\"productName\", pl.\"textDescription\"\nFROM products AS pr\nJOIN productlines AS pl\n  ON pl.\"productLine\" = pr.\"productLine\"\nORDER BY pr.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 307.14,
+    "error": ""
+  },
+  {
+    "question": "Get customers with sales rep names",
+    "generated_sql": "SELECT c.\"customerNumber\", c.\"customerName\", e.\"firstName\", e.\"lastName\"\nFROM customers AS c\nLEFT JOIN employees AS e\n  ON e.\"employeeNumber\" = c.\"salesRepEmployeeNumber\"\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 349.43,
+    "error": ""
+  },
+  {
+    "question": "Get orders with customer city",
+    "generated_sql": "SELECT o.\"orderNumber\", o.\"orderDate\", c.city\nFROM orders AS o\nJOIN customers AS c\n  ON c.\"customerNumber\" = o.\"customerNumber\"\nORDER BY o.\"orderNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 346.18,
+    "error": ""
+  },
+  {
+    "question": "Get employees and their manager",
+    "generated_sql": "SELECT e.\"employeeNumber\", e.\"firstName\", e.\"lastName\", m.\"firstName\" AS \"managerFirstName\", m.\"lastName\" AS \"managerLastName\"\nFROM employees AS e\nLEFT JOIN employees AS m\n  ON m.\"employeeNumber\" = e.\"reportsTo\"\nORDER BY e.\"employeeNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 323.24,
+    "error": ""
+  },
+  {
+    "question": "Get orderdetails with product vendor",
+    "generated_sql": "SELECT od.\"orderNumber\", od.\"productCode\", pr.\"productVendor\"\nFROM orderdetails AS od\nJOIN products AS pr\n  ON pr.\"productCode\" = od.\"productCode\"\nORDER BY od.\"orderNumber\", od.\"productCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 325.13,
+    "error": ""
+  },
+  {
+    "question": "Get payments with customer country",
+    "generated_sql": "SELECT p.\"customerNumber\", p.\"checkNumber\", p.amount, c.country\nFROM payments AS p\nJOIN customers AS c\n  ON c.\"customerNumber\" = p.\"customerNumber\"\nORDER BY p.\"customerNumber\", p.\"checkNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 345.37,
+    "error": ""
+  },
+  {
+    "question": "Count customers per country",
+    "generated_sql": "SELECT c.country, COUNT(*) AS customer_count\nFROM customers AS c\nGROUP BY c.country\nORDER BY c.country;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 339.65,
+    "error": ""
+  },
+  {
+    "question": "Total payments per customer",
+    "generated_sql": "SELECT c.\"customerNumber\", c.\"customerName\", SUM(p.amount) AS total_payments\nFROM customers AS c\nJOIN payments AS p\n  ON p.\"customerNumber\" = c.\"customerNumber\"\nGROUP BY c.\"customerNumber\", c.\"customerName\"\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 324.03,
+    "error": ""
+  },
+  {
+    "question": "Number of orders per status",
+    "generated_sql": "SELECT o.status, COUNT(*) AS order_count\nFROM orders AS o\nGROUP BY o.status\nORDER BY o.status;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 338.55,
+    "error": ""
+  },
+  {
+    "question": "Products per product line",
+    "generated_sql": "SELECT p.\"productLine\", COUNT(*) AS product_count\nFROM products AS p\nGROUP BY p.\"productLine\"\nORDER BY p.\"productLine\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 314.97,
+    "error": ""
+  },
+  {
+    "question": "Employees per office",
+    "generated_sql": "SELECT e.\"officeCode\", COUNT(*) AS employee_count\nFROM employees AS e\nGROUP BY e.\"officeCode\"\nORDER BY e.\"officeCode\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 320.33,
+    "error": ""
+  },
+  {
+    "question": "Total stock per product vendor",
+    "generated_sql": "SELECT p.\"productVendor\", SUM(p.\"quantityInStock\") AS total_stock\nFROM products AS p\nGROUP BY p.\"productVendor\"\nORDER BY p.\"productVendor\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 313.14,
+    "error": ""
+  },
+  {
+    "question": "Average buy price per product line",
+    "generated_sql": "SELECT p.\"productLine\", AVG(p.\"buyPrice\") AS avg_buy_price\nFROM products AS p\nGROUP BY p.\"productLine\"\nORDER BY p.\"productLine\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 355.34,
+    "error": ""
+  },
+  {
+    "question": "Orders per customer",
+    "generated_sql": "SELECT c.\"customerNumber\", c.\"customerName\", COUNT(o.\"orderNumber\") AS order_count\nFROM customers AS c\nJOIN orders AS o\n  ON o.\"customerNumber\" = c.\"customerNumber\"\nGROUP BY c.\"customerNumber\", c.\"customerName\"\nORDER BY c.\"customerNumber\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 329.38,
+    "error": ""
+  },
+  {
+    "question": "Max MSRP per product line",
+    "generated_sql": "SELECT p.\"productLine\", MAX(p.\"MSRP\") AS max_msrp\nFROM products AS p\nGROUP BY p.\"productLine\"\nORDER BY p.\"productLine\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 312.93,
+    "error": ""
+  },
+  {
+    "question": "Min buy price per vendor",
+    "generated_sql": "SELECT p.\"productVendor\", MIN(p.\"buyPrice\") AS min_buy_price\nFROM products AS p\nGROUP BY p.\"productVendor\"\nORDER BY p.\"productVendor\";",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 341.38,
+    "error": ""
+  },
+  {
+    "question": "Total number of customers",
+    "generated_sql": "SELECT COUNT(*) AS total_customers\nFROM customers AS c;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 324.36,
+    "error": ""
+  },
+  {
+    "question": "Total number of products",
+    "generated_sql": "SELECT COUNT(*) AS total_products\nFROM products AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 323.42,
+    "error": ""
+  },
+  {
+    "question": "Total revenue from payments",
+    "generated_sql": "SELECT SUM(p.amount) AS total_revenue\nFROM payments AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 310.41,
+    "error": ""
+  },
+  {
+    "question": "Average product price",
+    "generated_sql": "SELECT AVG(p.\"buyPrice\") AS average_product_price\nFROM products AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 325.6,
+    "error": ""
+  },
+  {
+    "question": "Max payment amount",
+    "generated_sql": "SELECT MAX(p.amount) AS max_payment_amount\nFROM payments AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 339.03,
+    "error": ""
+  },
+  {
+    "question": "Min payment amount",
+    "generated_sql": "SELECT MIN(p.amount) AS min_payment_amount\nFROM payments AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 315.77,
+    "error": ""
+  },
+  {
+    "question": "Count total orders",
+    "generated_sql": "SELECT COUNT(*) AS total_orders\nFROM orders AS o;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 305.67,
+    "error": ""
+  },
+  {
+    "question": "Total quantity in stock",
+    "generated_sql": "SELECT SUM(p.\"quantityInStock\") AS total_quantity_in_stock\nFROM products AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 314.28,
+    "error": ""
+  },
+  {
+    "question": "Average MSRP",
+    "generated_sql": "SELECT AVG(p.\"MSRP\") AS average_msrp\nFROM products AS p;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 322.41,
+    "error": ""
+  },
+  {
+    "question": "Number of employees",
+    "generated_sql": "SELECT COUNT(*) AS total_employees\nFROM employees AS e;",
+    "executed_successfully": true,
+    "correct_result": true,
+    "retry_needed": false,
+    "final_status": "success",
+    "latency_ms": 259.43,
+    "error": ""
+  }
+]
